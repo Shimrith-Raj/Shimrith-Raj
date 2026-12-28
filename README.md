@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-I build Windows software and AI search, mostly in Rust. Both projects below are free to use and MIT-licensed.
+I build Windows software and AI, mostly in Rust and Python. All three projects below are free, and their code is public.
 
 ## [Shimmy Optimizer](https://github.com/Shimrith-Raj/Shimmy-optimizer)
 
@@ -16,6 +16,17 @@ On ASUS laptops that support it, Shimmy also sets the fan mode and battery charg
 **[Download for Windows](https://github.com/Shimrith-Raj/Shimmy-optimizer/releases/latest)** · [Website](https://shimmy-optimizer.vercel.app) · Rust, Tauri 2, C#
 
 <a href="https://github.com/Shimrith-Raj/Shimmy-optimizer"><img src="assets/shimmy-home.png" alt="Shimmy's home screen: 73% of memory in use, processor at 70 °C, 91 GB free on C: and the battery held at 41%" width="100%"></a>
+
+## [SRI-LANKA-GPT](https://github.com/Shimrith-Raj/SRI-LANKA-GPT)
+
+A small language model that answers questions about Sri Lanka: its history, places, food, culture and wildlife. It runs offline on a laptop graphics card, with no web search. I fine-tuned Qwen2.5-1.5B on Wikipedia and public-domain books about Ceylon, then polished it on my own 4 GB RTX 3050.
+
+**[Get the model](https://huggingface.co/shimmyyyyyyy/SRI-LANKA-GPT-1.5B-LoRA)** · [Training notebook](https://github.com/Shimrith-Raj/SRI-LANKA-GPT/blob/main/notebooks/train_sri_lanka_colab.ipynb) · Python, PyTorch, QLoRA, FastAPI
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lanka-dark.svg">
+  <img src="assets/lanka-light.svg" alt="Trained on 1.62 million words: 777,000 from 5 historical books and 847,000 from 664 Wikipedia articles. 1.5 billion parameters, running in 1.86 GB of GPU memory." width="100%">
+</picture>
 
 ## [VectorForge RAG](https://github.com/Shimrith-Raj/Production-Grade-RAG-for-LLM-in-RUST)
 
@@ -33,6 +44,6 @@ A chatbot that answers questions about your PDFs and cites the passages it used.
 ## What I work with
 
 - **Desktop:** Rust, Tauri 2, the Windows API, C#, PowerShell
-- **Search and AI:** Qdrant, ONNX models through fastembed, BM25, rerankers
+- **AI:** Python, PyTorch, Transformers, QLoRA fine-tuning, Qdrant, ONNX, BM25, rerankers
 - **Web:** TypeScript, React, Next.js, Tailwind CSS, Axum
 - **Testing and shipping:** proptest, GitHub Actions, Docker, NSIS installers
